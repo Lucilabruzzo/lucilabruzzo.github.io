@@ -451,3 +451,116 @@ footer {background:#f1eef4;border-color:#dfd9e5;}
   .fade-in {opacity:1;transform:none;transition:none;}
   html {scroll-behavior:auto;}
 }
+
+/* ========== Identidad visual unificada · diciembre 2026 ========== */
+/* Referencia de diseño: navegación liviana, formas suaves y bloques espaciosos. */
+:root {
+  --brand-ink: #253f47;
+  --brand-ink-dark: #1c3239;
+  --brand-coral: #e7a497;
+  --brand-lavender: #dcd6e8;
+  --brand-paper: #fbfaf8;
+  --brand-soft: #f2f0f8;
+  --brand-border: #e3dfe8;
+}
+body { color:var(--brand-ink); background:var(--brand-paper); font-family: Arial, Helvetica, sans-serif; }
+h1,h2,h3,h4 {color:var(--brand-ink);}
+a {color:#31545b;}
+a:hover {color:#9b5265;}
+:focus-visible {outline:3px solid #aa667a; outline-offset:3px;}
+/* A coherent floating navigation on all pages */
+nav {
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1.3rem;padding:.68rem clamp(1rem,4vw,4rem);
+  background:rgba(251,250,248,.96);border-bottom:1px solid var(--brand-border);
+  box-shadow:0 7px 28px rgba(37,63,71,.055);backdrop-filter:blur(14px);
+}
+nav::before {
+  content:"Lucila Bruzzo";white-space:nowrap;
+  font:normal 1.2rem Georgia,serif;color:var(--brand-ink);
+  letter-spacing:-.025em;
+}
+nav ul {justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:.3rem .35rem;padding:0;margin:0;}
+nav li {margin:0;}
+nav a {display:inline-block;padding:.6rem .85rem;border-radius:999px;
+  color:var(--brand-ink);font-size:.91rem;font-weight:600;transition:background .2s,color .2s;}
+nav a::after {display:none;}
+nav a:hover {background:#eeeaf5;text-shadow:none;color:var(--brand-ink);}
+nav a[aria-current="page"] {background:#e8e2f0;color:var(--brand-ink);}
+nav li:last-child a {background:var(--brand-ink);color:white;}
+nav li:last-child a:hover {background:var(--brand-ink-dark);color:#fff;}
+/* Interior page headers: no more full-screen blank space */
+header.hero:not(.hero-new) {max-width:none;min-height:220px;padding:3.5rem 1.25rem 3rem;
+  background:linear-gradient(125deg,#f8f2f3 0%,#f0edf7 100%);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+header.hero:not(.hero-new) h1 {font:normal clamp(2.4rem,5vw,4rem)/1.13 Georgia,serif;
+  letter-spacing:-.03em;color:var(--brand-ink);margin:0;}
+header.hero:not(.hero-new) p {margin:1rem 0 0;}
+/* Text and section spacing throughout interior pages */
+main:not(.home-main) {max-width:920px;width:100%;padding:1.2rem clamp(1.1rem,4vw,2rem) 4rem;}
+main:not(.home-main) > section {margin-block:1.5rem;padding-block:1.3rem;}
+main:not(.home-main) h2 {font:normal clamp(1.65rem,3vw,2.25rem)/1.22 Georgia,serif;}
+main:not(.home-main) h3 {color:var(--brand-ink);}
+main:not(.home-main) .container {max-width:850px;padding:1rem;}
+main:not(.home-main) p {line-height:1.85;}
+main:not(.home-main) ul:not(.cards), main:not(.home-main) ol {padding-left:1.5rem;margin:1rem 0;}
+/* Rounded, softly animated cards everywhere */
+.area-card,.card,.blog-card,.newsletter-box,.approach-panel,.undecided-panel {
+  border-radius:36px;
+  border:1px solid var(--brand-border);
+  box-shadow:0 12px 36px rgba(37,63,71,.045);
+}
+.area-card {border-radius:44px; padding:2.2rem;}
+.area-card:hover,.card:hover,.blog-card:hover {
+  background:#fff;transform:translateY(-6px);
+  box-shadow:0 20px 45px rgba(37,63,71,.105);
+  border-color:#d5ccdf;
+}
+.card {min-width:0;flex:1;padding:2rem 1.5rem;}
+.cards {flex-wrap:wrap;align-items:stretch;gap:1rem;}
+.cards > a {display:flex;flex:1;min-width:min(100%,210px);text-decoration:none;}
+.cards > a .card {width:100%;}
+.blog-card,.newsletter-box {background:#f7f5fa;}
+.blog-card:hover {background:#fff;}
+/* Override inherited brown CTA styles */
+.cta-button,.newsletter-box button,button[type="submit"] {
+  background:#314c52;color:#fff!important;border-radius:999px;
+  border:2px solid #314c52;padding:.9rem 1.65rem;
+  box-shadow:0 7px 18px rgba(49,76,82,.12);
+  font-family:Arial,Helvetica,sans-serif;font-weight:700;
+}
+.cta-button:hover,.newsletter-box button:hover,button[type="submit"]:hover {
+  background:#20383f;border-color:#20383f;color:#fff!important;
+}
+.secondary-button {border-radius:999px;}
+.hero-new .cta-button,.home-booking .cta-button {background:#314c52;}
+.undecided-panel {background:#fff;}
+.undecided-panel h3 {font-size:1.7rem;}
+/* Gentle reveal on scroll, only when JS opts in */
+.reveal-ready {opacity:0;transform:translateY(30px);
+  transition:opacity .75s ease,transform .75s cubic-bezier(.2,.75,.2,1);}
+.reveal-ready.reveal-visible {opacity:1;transform:translateY(0);}
+.reveal-ready.area-card:nth-child(2),.reveal-ready.blog-card:nth-child(even) {transition-delay:.09s;}
+.reveal-ready.area-card:nth-child(3) {transition-delay:.17s;}
+/* Responsive navigation + content */
+@media(max-width:900px) {
+ nav {flex-direction:column;justify-content:center;gap:.35rem;padding:.65rem .6rem;}
+ nav::before {font-size:1.08rem;}
+ nav ul {justify-content:center;gap:.05rem;}
+ nav a {font-size:.82rem;padding:.44rem .65rem;}
+ body {padding-top:118px;}
+ .hero-new {padding-top:3rem;}
+ .area-card {border-radius:36px;}
+}
+@media(max-width:480px) {
+ body {padding-top:132px;}
+ nav a {font-size:.78rem;padding:.4rem .5rem;}
+ header.hero:not(.hero-new) {min-height:175px;padding:2.7rem .9rem;}
+ .area-card,.card,.blog-card,.newsletter-box,.undecided-panel {border-radius:28px;}
+ .home-section {padding-inline:1.1rem;}
+}
+@media(prefers-reduced-motion:reduce) {
+ .fade-in,.reveal-ready {opacity:1!important;transform:none!important;transition:none!important;}
+ .area-card:hover,.card:hover,.blog-card:hover {transform:none;}
+}
