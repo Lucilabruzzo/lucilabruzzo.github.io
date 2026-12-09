@@ -1033,3 +1033,68 @@ main.interior-redesign > section.about-next-step-band {
 @media (prefers-reduced-motion:reduce) {
  .page-about .therapy-audience-band .audience-card-grid li:hover {transform:none;}
 }
+
+/* Ajuste final CTA + acreditación externa en Sobre mí */
+main.interior-redesign.page-about > section.about-next-step-band .container {
+  width:100%;
+  max-width:900px!important;
+  margin-inline:auto!important;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center!important;
+}
+main.interior-redesign.page-about > section.about-next-step-band .container > p:not(.eyebrow) {
+  width:100%;
+  max-width:760px!important;
+  font:normal clamp(1.2rem,1.8vw,1.48rem)/1.75 Arial,Helvetica,sans-serif!important;
+  text-align:center!important;
+  margin:0 auto 1.35rem!important;
+}
+main.interior-redesign.page-about > section.about-next-step-band .about-next-step-link {
+  display:inline!important;
+  padding:0!important;
+  margin:0!important;
+  background:transparent!important;
+  color:#314c52!important;
+  border:0!important;
+  border-bottom:2px solid #e7a497!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+  font-weight:700;
+}
+main.interior-redesign.page-about > section.about-next-step-band .about-booking-button {
+  display:inline-block;
+  background:#314c52;
+  color:white!important;
+  font:700 clamp(.98rem,1.25vw,1.15rem)/1.4 Arial,Helvetica,sans-serif;
+  padding:1.1rem 2rem;
+  text-decoration:none!important;
+  border:2px solid #314c52;
+  border-radius:999px;
+  margin:1.2rem auto 0;
+  box-shadow:0 8px 22px rgba(49,76,82,.13);
+}
+main.interior-redesign.page-about > section.about-next-step-band .about-booking-button:hover {
+  background:#20383f;border-color:#20383f;color:#fff!important;
+}
+main.interior-redesign > section.about-professional-profile-band {
+  background:#fff;
+  padding:clamp(2rem,4vw,3.8rem) 1.25rem;
+}
+.page-about .about-professional-profile-band .container {max-width:850px!important;}
+.about-professional-profile-box {
+  border:1px solid #e6e1ed;
+  border-radius:36px;
+  background:#fbfaf8;
+  padding:clamp(1.2rem,3vw,2rem);
+  text-align:center;
+}
+.about-professional-profile-box .eyebrow {color:#a25f70;}
+.about-professional-profile-box .itscomplicated-card {max-width:100%;overflow:hidden;}
+@media(max-width:600px) {
+  main.interior-redesign.page-about > section.about-next-step-band .about-booking-button {
+    width:100%;max-width:360px;text-align:center;padding:.95rem 1.1rem;
+  }
+}
