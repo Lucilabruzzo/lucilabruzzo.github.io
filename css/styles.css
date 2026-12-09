@@ -564,3 +564,30 @@ main:not(.home-main) ul:not(.cards), main:not(.home-main) ol {padding-left:1.5re
  .fade-in,.reveal-ready {opacity:1!important;transform:none!important;transition:none!important;}
  .area-card:hover,.card:hover,.blog-card:hover {transform:none;}
 }
+
+
+/* Ilustración original aprobada para Sobre mí. Se muestra al subir el GIF a /images/. */
+main:not(.home-main) > .conversation-art-section {
+  max-width: 840px;
+  margin: 2.3rem auto 3.5rem;
+  padding: 0 1rem;
+}
+.conversation-art {
+  width: min(100%, 660px);
+  margin: 0 auto;
+  padding: clamp(.35rem, 1.5vw, .8rem);
+  background: #f9f4ed;
+  border-radius: 38px;
+  box-shadow: 0 16px 48px rgba(49, 76, 82, .055);
+}
+.conversation-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 30px;
+}
+@media (max-width: 600px) {
+  main:not(.home-main) > .conversation-art-section {margin: 1.5rem auto 2.5rem;padding:0 .25rem;}
+  .conversation-art {border-radius:26px;padding:.25rem;}
+  .conversation-art img {border-radius:22px;}
+}
