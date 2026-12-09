@@ -1098,3 +1098,34 @@ main.interior-redesign > section.about-professional-profile-band {
     width:100%;max-width:360px;text-align:center;padding:.95rem 1.1rem;
   }
 }
+
+/* Centrado explicito del cierre - version 2 */
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band {
+  text-align:center!important;
+}
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band > .container {
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin-inline:auto!important;
+  width:100%!important;
+  max-width:900px!important;
+  text-align:center!important;
+}
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band .eyebrow,
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band h2,
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band .container > p,
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band .container > a {
+  text-align:center!important;
+  margin-inline:auto!important;
+}
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band h2 {
+  width:100%;
+  max-width:850px!important;
+}
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band .container > p:not(.eyebrow) {
+  max-width:760px!important;
+  font-size:clamp(1.2rem,1.9vw,1.48rem)!important;
+  line-height:1.75!important;
+}
