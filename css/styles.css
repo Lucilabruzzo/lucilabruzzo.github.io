@@ -889,3 +889,39 @@ body:has(.page-about) .about-intro-grid {grid-template-columns:minmax(0,1.2fr) m
   .page-about .therapy-audience-band h2,
   .page-about .therapy-method-band h2 {max-width:none;}
 }
+
+/* GIF original de la madeja en Mi enfoque de trabajo */
+.page-about .therapy-method-band .container {
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(220px,.72fr);
+  gap:clamp(1.5rem,4vw,4rem);
+  align-items:center;
+}
+.page-about .therapy-method-band .container > .method-copy {
+  grid-column:1;
+  grid-row:1;
+  min-width:0;
+}
+.page-about .therapy-method-band .container > .method-weaving-art {
+  grid-column:2;
+  grid-row:1;
+  margin:0;
+  padding:clamp(.5rem,1.4vw,1rem);
+  background:#fbf5ee;
+  border-radius:36px;
+  box-shadow:0 14px 42px rgba(37,63,71,.06);
+  width:100%;
+  max-width:360px;
+  justify-self:center;
+}
+.method-weaving-art img {
+  display:block;width:100%;height:auto;
+  border-radius:27px;
+}
+@media(max-width:800px) {
+  .page-about .therapy-method-band .container {display:block;}
+  .page-about .therapy-method-band .container > .method-weaving-art {
+    margin:2rem auto 0;
+    max-width:310px;
+  }
+}
