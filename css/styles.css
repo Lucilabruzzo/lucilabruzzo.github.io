@@ -670,3 +670,38 @@ body:has(.about-perspective-section) main:not(.home-main) > section.about-perspe
 @media(prefers-reduced-motion:reduce) {
   .about-perspective-grid .conversation-art {transition:none;}
 }
+
+/* Retrato complementario en Sobre mí: imagen junto al texto original */
+.about-intro-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0,1.25fr) minmax(260px,.85fr);
+  align-items: center;
+  gap: clamp(2rem,5vw,4.5rem);
+}
+body:has(.about-perspective-section) .about-intro-grid .container {
+  max-width: none;
+  min-width: 0;
+}
+.about-portrait {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  background: #e8e2f0;
+  padding: 10px;
+  border-radius: 43% 43% 23% 23%;
+  box-shadow: 0 18px 48px rgba(37,63,71,.08);
+}
+.about-portrait img {
+  display:block;
+  width:100%;
+  aspect-ratio: 4/5;
+  object-fit:cover;
+  object-position: 38% center;
+  border-radius: 43% 43% 22% 22%;
+}
+@media(max-width:760px) {
+  .about-intro-grid {grid-template-columns:1fr;gap:2.2rem;}
+  .about-portrait {max-width:350px;width:82%;margin:0 auto;}
+}
