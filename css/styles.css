@@ -1129,3 +1129,68 @@ body main.interior-redesign.page-about > section.editorial-band.about-next-step-
   font-size:clamp(1.2rem,1.9vw,1.48rem)!important;
   line-height:1.75!important;
 }
+
+/* === Tarjetas con aire e iconografía, y portadas editoriales === */
+.page-about .therapy-audience-band > .container > ul.audience-card-grid{
+ display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px!important;
+ width:100%;max-width:100%;padding:0!important;margin:1.8rem 0 0!important;list-style:none!important;
+}
+.page-about .therapy-audience-band .audience-card-grid > li{
+ box-sizing:border-box;min-width:0;min-height:192px;margin:0!important;
+ padding:28px!important;border:1px solid #e4e0e8!important;border-radius:32px;
+ background:#fff;display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+ justify-content:center!important;gap:18px;
+ font:normal clamp(1.05rem,1.35vw,1.3rem)/1.42 Georgia,serif!important;
+ box-shadow:0 10px 28px rgba(37,63,71,.045);
+}
+.page-about .audience-card-label{display:block;max-width:100%;overflow-wrap:break-word;}
+.editorial-icon-frame{
+ display:inline-flex;flex:none;width:49px;height:49px;align-items:center;justify-content:center;
+ background:#f1eee6;color:#3d6865;border-radius:14px;
+}
+.editorial-card-icon{width:25px;height:25px;display:block;}
+.page-about .therapy-method-band .weaving-goals-title{text-align:center;margin:0 0 1.2rem;}
+.page-about .therapy-method-band ul.weaving-goals-grid{
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:12px!important;margin:0!important;padding:0!important;list-style:none!important;
+}
+.page-about .therapy-method-band .weaving-goals-grid > li{
+ box-sizing:border-box;min-width:0;min-height:138px;padding:18px!important;margin:0!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ justify-content:center!important;gap:13px;background:#f2f0f8;border:1px solid #e3dee9!important;
+ border-radius:24px;text-align:center!important;font:.94rem/1.48 Arial,Helvetica,sans-serif;
+}
+.weaving-goal-label{display:block;text-align:center;overflow-wrap:break-word;}
+.page-blog .blog-articles-band .blog-card{
+ padding:0!important;overflow:hidden;display:flex;flex-direction:column;
+ border-radius:30px;border:1px solid #e5dfd7;background:#fff;
+}
+.page-blog .blog-articles-band .blog-cover{
+ display:block;height:190px;width:100%;overflow:hidden;background:#eee5cf;flex:none;
+}
+.page-blog .blog-articles-band .blog-cover img{
+ display:block;width:100%;height:100%;object-fit:cover;
+}
+.page-blog .blog-articles-band .blog-card-body{
+ display:flex;flex-direction:column;flex:1;gap:.75rem;
+ padding:clamp(1.4rem,2.5vw,2rem)!important;
+}
+.page-blog .blog-articles-band .blog-card h2{
+ font:normal clamp(1.4rem,2vw,1.9rem)/1.25 Georgia,serif;margin:0;max-width:none;
+}
+.page-blog .blog-articles-band .blog-card h2::after{display:none;}
+.page-blog .blog-articles-band .blog-card p{margin:0;line-height:1.65;}
+.page-blog .blog-topic{
+ align-self:flex-start;display:inline-block;padding:7px 12px;
+ border-radius:999px;background:#f1efe5;color:#476763;
+ font:700 .72rem/1.2 Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.09em;
+}
+.page-blog .blog-articles-band .blog-card .read-more{margin-top:auto;align-self:flex-start;padding-top:1rem;}
+@media(max-width:900px){.page-about .therapy-audience-band > .container > ul.audience-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;}}
+@media(max-width:630px){
+ .page-about .therapy-audience-band > .container > ul.audience-card-grid{grid-template-columns:1fr!important;}
+ .page-about .therapy-audience-band .audience-card-grid > li{min-height:130px;padding:23px!important;}
+ .page-about .therapy-method-band ul.weaving-goals-grid{grid-template-columns:1fr!important;}
+ .page-about .therapy-method-band .weaving-goals-grid > li{min-height:110px;}
+ .page-blog .blog-articles-band .blog-cover{height:165px;}
+}
