@@ -83,15 +83,18 @@
       </section>
 
 
-<br><br><br>
-
-<section class="newsletter fade-in editorial-band blog-newsletter-band"><div class="container newsletter-box"><h2>Novedades del blog</h2><p>Por el momento no hay una suscripción activa. Podés leer las publicaciones o escribirme por <a href="mailto:lucilabruzzo@gmail.com?subject=Consulta%20sobre%20el%20blog">correo electrónico</a>.</p></div></section>
+<section class="newsletter fade-in editorial-band blog-newsletter-band lb-newsletter" aria-labelledby="newsletter-title">
+<div class="lb-newsletter-layout"><div><p class="lb-kicker">LECTURAS Y REFLEXIONES</p><h2 id="newsletter-title">Novedades del blog</h2><p>Si querés recibir noticias sobre nuevos artículos y recursos, podés solicitar sumarte a la lista por correo.</p></div>
+<form id="newsletter-form" class="lb-newsletter-form" novalidate><label for="newsletter-email">Tu correo electrónico</label>
+<div class="lb-newsletter-controls"><input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required><button type="submit">Solicitar suscripción</button></div>
+<p class="lb-newsletter-notice">Al enviar, se abrirá tu aplicación de correo para confirmar la solicitud. La inscripción no es automática y se completará después de recibir tu mensaje. Podés pedir la baja cuando quieras. <a href="privacy.html">Privacidad</a>.</p>
+<p role="status" id="newsletter-status" aria-live="polite"></p></form></div></section>
 
 
     
 
     
-<section class="lb-quick-booking"><a href="https://calendly.com/lucilabruzzo/50min" target="_blank" rel="noopener noreferrer">Ver horarios disponibles</a></section>
+
     
   </main>
 
@@ -112,5 +115,6 @@
 <script defer src="js/site-enhancements.js"></script>
 <script defer src="js/privacy-consent.js"></script>
 <script defer src="js/external-embeds.js"></script>
+<script defer src="js/newsletter-request.js"></script>
 </body>
 </html>
