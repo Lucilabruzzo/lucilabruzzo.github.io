@@ -1197,3 +1197,57 @@ body main.interior-redesign.page-about > section.editorial-band.about-next-step-
 
 /* Primer despliegue: consentimiento y reproductores a demanda */
 .lb-cookie-banner[hidden]{display:none!important}.lb-cookie-banner{position:fixed;z-index:10000;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1rem max(1rem,calc((100% - 1150px)/2));background:#f7f2ec;color:#253f47;border-top:1px solid #dcd6e8;box-shadow:0 -4px 20px #253f4722}.lb-cookie-banner p{margin:.3rem 0;max-width:62ch;font-size:.93rem}.lb-cookie-actions{display:flex;gap:.6rem;flex-wrap:wrap}.lb-cookie-actions button,.lb-cookie-settings,.lb-embed-prompt button{min-height:44px;padding:.65rem 1rem;border:2px solid #314c52;border-radius:99px;background:transparent;color:#253f47;cursor:pointer;font:inherit;font-size:.92rem}.lb-cookie-actions button[data-consent=accept],.lb-embed-prompt button{background:#314c52;color:#fff}.lb-cookie-settings{display:block;margin:1rem auto;border:1px solid currentColor;color:inherit}.lb-cookie-banner button:focus-visible,.lb-cookie-settings:focus-visible,.lb-embed-prompt button:focus-visible{outline:3px solid #a25f70;outline-offset:3px}.lb-embed-prompt{padding:1.5rem;border:1px solid #dcd6e8;border-radius:16px;background:#f7f2ec;color:#253f47}.lb-quick-booking{text-align:center;margin:1.5rem}.lb-quick-booking a{display:inline-block;background:#314c52;color:white;padding:.8rem 1.25rem;border-radius:99px;text-decoration:none}@media(max-width:640px){.lb-cookie-banner{padding:1rem}.lb-cookie-actions{width:100%}.lb-cookie-actions button{flex:1 1 135px}}
+
+
+/* Etapa 1 revisión UX: honorarios y perfil profesional */
+.page-honorarios { background:#f7f2ec; }
+.page-honorarios .pricing-layout { width:min(100%, 1200px); max-width:1200px; margin:0 auto; padding:0 1.5rem 4rem; }
+.page-honorarios .pricing-hero { min-height:0; padding:5.5rem 0 4.5rem; display:grid; grid-template-columns:minmax(0,1.6fr) minmax(230px,.55fr); align-items:end; gap:3.5rem; text-align:left; background:transparent; }
+.page-honorarios .pricing-kicker, .legal-layout .pricing-kicker { font-size:.78rem; letter-spacing:.15em; font-weight:700; color:#a25f70; text-transform:uppercase; }
+.page-honorarios .pricing-hero h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(2.8rem,5.2vw,5rem); line-height:1.08; color:#253f47; max-width:13ch; margin:.6rem 0 1.4rem; }
+.page-honorarios .pricing-hero-copy > p:last-child { font-size:1.13rem; line-height:1.7; max-width:55ch; }
+.page-honorarios .pricing-aside { background:#dcd6e8; padding:1.9rem 2rem; border-radius:28px; align-self:end; }
+.page-honorarios .pricing-aside p { font-family:Georgia,serif; font-size:1.35rem; margin:0 0 .6rem; color:#253f47; }
+.page-honorarios .pricing-aside a, .page-honorarios .pricing-payment-aside a { color:#253f47; font-weight:700; text-decoration:underline; }
+.page-honorarios .pricing-section-head { margin:0 0 2rem; }
+.page-honorarios .pricing-section-head h2,.page-honorarios .pricing-payment h2,.page-honorarios .pricing-final h2 {font:400 clamp(2rem,3.2vw,3.3rem)/1.15 Georgia,serif;color:#253f47;margin:.5rem 0 1rem;}
+.page-honorarios .pricing-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.2rem; align-items:stretch; }
+.page-honorarios .pricing-card { display:flex; flex-direction:column; align-items:flex-start; min-width:0; border:1px solid #e7e1dd; padding:2rem; border-radius:30px; background:#fff; box-shadow:0 12px 35px #253f470d; transition:transform .2s,box-shadow .2s; }
+.page-honorarios .pricing-card-primary {background:#314c52;color:#fff;border-color:#314c52;}
+.page-honorarios .pricing-card-lavender {background:#e8e1ef;}
+.page-honorarios .pricing-card-cream {background:#fffaf4;}
+.page-honorarios .pricing-card-label {font-size:.87rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin:0 0 2rem;}
+.page-honorarios .pricing-amount {font:400 clamp(2.6rem,3.6vw,4.2rem)/1 Georgia,serif;white-space:nowrap;margin:0 0 .7rem;}
+.page-honorarios .pricing-amount span {font:600 1rem/1.5 system-ui,sans-serif;}
+.page-honorarios .pricing-duration {font-weight:700;font-size:.95rem;margin-bottom:1.4rem;}
+.page-honorarios .pricing-card > p:not(.pricing-card-label) {line-height:1.6;}
+.page-honorarios .pricing-card .pricing-small {font-size:.85rem;margin:0 0 1rem;}
+.page-honorarios .pricing-card .pricing-small a {text-decoration:underline;color:inherit;}
+.page-honorarios .pricing-link { margin-top:auto; display:inline-flex; align-items:center; justify-content:center; gap:.6rem; min-height:48px; padding:.8rem 1.25rem; border:2px solid #314c52; border-radius:99px; color:#253f47; text-decoration:none; background:transparent; font-weight:700; text-align:center; }
+.page-honorarios .pricing-link-primary {background:#314c52;color:#fff;border-color:#314c52;}
+.page-honorarios .pricing-card-primary .pricing-link-primary {background:#fff;color:#253f47;border-color:#fff;}
+.page-honorarios .pricing-payment {margin:5rem 0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.75fr);gap:4rem;align-items:center;}
+.page-honorarios .pricing-payment > div > p {max-width:58ch;line-height:1.75;}
+.page-honorarios .pricing-payment-aside {background:#dcd6e8;border-radius:30px;padding:2.3rem;}
+.page-honorarios .pricing-payment-aside h3 {font:400 1.8rem Georgia,serif;margin:0 0 1rem;}
+.page-honorarios .pricing-payment-aside p {line-height:1.65;}
+.page-honorarios .pricing-final {text-align:center;background:#e8efee;padding:3.5rem 2rem;border-radius:32px;}
+.page-honorarios .pricing-final > p:not(.pricing-kicker) {max-width:55ch;margin:0 auto 1.5rem;}
+.page-honorarios .pricing-final-actions {display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;}
+.page-honorarios .pricing-final-actions .pricing-link {margin:0;}
+.page-honorarios .pricing-final-actions > a:not(.pricing-link){text-decoration:underline;color:#253f47;font-weight:700;}
+.legal-layout {max-width:800px;margin:0 auto;padding:5rem 1.5rem;}
+.legal-layout h1 {font:400 clamp(2.6rem,5vw,4rem)/1.15 Georgia,serif;color:#253f47;}
+.legal-layout section {padding:1.2rem 0;border-bottom:1px solid #dcd6e8;}
+.legal-layout section h2 {font:400 1.8rem Georgia,serif;color:#253f47;}
+.legal-layout p {line-height:1.75;}
+.lb-official-badge {display:flex;justify-content:center;align-items:center;flex-direction:column;}
+.lb-badge-reveal {max-width:350px;width:100%;display:flex;flex-direction:column;gap:.25rem;align-items:center;padding:1.15rem 1.8rem;background:white;border:1px solid #dcd6e8;border-radius:18px;box-shadow:0 6px 22px #253f4714;color:#253f47;cursor:pointer;font:inherit;}
+.lb-badge-brand {font-size:1.14rem;font-weight:700;letter-spacing:-.03em;}
+.lb-badge-name {font:400 1.35rem Georgia,serif;}
+.lb-badge-subtitle {font-size:.78rem;opacity:.8;}
+.lb-badge-reveal:focus-visible {outline:3px solid #a25f70;outline-offset:3px;}
+.lb-official-badge .itscomplicated-badge[hidden], .lb-official-badge .itscomplicated-card[hidden]{display:none!important;}
+@media(hover:hover){.page-honorarios .pricing-card:hover{transform:translateY(-3px);box-shadow:0 16px 40px #253f4718;}}
+@media(max-width:800px){.page-honorarios .pricing-hero,.page-honorarios .pricing-payment{grid-template-columns:1fr;gap:1.5rem;padding-top:3rem;}.page-honorarios .pricing-grid{grid-template-columns:1fr;}.page-honorarios .pricing-card{padding:1.7rem;}.page-honorarios .pricing-layout{padding:0 1rem 3rem;}.page-honorarios .pricing-final{padding:2.5rem 1.25rem;}}
+@media(prefers-reduced-motion:reduce){.page-honorarios .pricing-card {transition:none;}}
