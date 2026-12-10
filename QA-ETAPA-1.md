@@ -38,3 +38,16 @@ Esta rama **no está publicada**. Las modificaciones de `main` deben ocurrir ún
 
 ## Aprobación
 No fusionar el pull request ni desplegar sin permiso expreso de Lucila.
+
+## Ajustes solicitados en pruebas de Codespaces — 10 diciembre 2026
+- [x] El aviso explica cookies opcionales; botones «Solo necesarias» y «Permitir cookies de análisis». El pie ofrece «Configurar cookies».
+- [x] «¿Para quién está pensada?» cambió a «¿Qué dificultades podemos trabajar?» para orientar el contenido a los malestares.
+- [x] Se retiró el segundo botón de reserva que duplicaba la llamada a la acción en Sobre mí.
+- [x] Se preparó la carga de insignia oficial de It's Complicated tras clic explícito, en lugar del enlace genérico al directorio.
+- [x] Spotify se identifica como tal en el cuadro previo a la carga, con botón «Escuchar en Spotify».
+- [x] La página Honorarios utiliza un diseño de tarjetas y secciones visuales, no solo texto centrado.
+- [x] Se eliminó «no se utiliza aquí una cotización automática», se retiró Australia y se confirmó transferencia en Europa/EE. UU. o Payoneer con 5 % de recargo.
+- [x] Condiciones de cancelación y reprogramación separadas en condiciones.html, con acceso desde los pies de página junto a privacidad.
+- [ ] Probar en Codespaces, después de actualizar con `git pull --ff-only`, la insignia oficial, contraste, mobile, la página Honorarios y el reproductor Spotify.
+- [ ] Verificar que la insignia oficial no falle al cargar por la URL del proveedor; requiere acción voluntaria del visitante para evitar cargas externas de terceros no solicitadas.
+- [ ] Validar jurídicamente el texto de Condiciones de atención antes de publicar.
