@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base target="_top">
+<style>
+  *{box-sizing:border-box}body{margin:0;background:#f7f2ec;color:#253f47;font:16px/1.6 Arial,sans-serif}
+  main{max-width:580px;margin:3rem auto;padding:2rem;background:white;border:1px solid #dcd6e8;border-radius:24px}
+  h1{font:400 2.15rem/1.2 Georgia,serif;margin:0 0 .75rem}
+  p{margin:.6rem 0 1.25rem}
+  label{display:block;font-weight:700;margin:.9rem 0 .35rem}
+  input[type=text],input[type=email]{width:100%;padding:.85rem;border:1px solid #93a3a5;border-radius:9px;font:inherit}
+  .check{display:flex;gap:.75rem;align-items:start;font-weight:400;margin:1rem 0}
+  .check input{margin-top:.35rem}
+  button{background:#314c52;color:white;font:700 1rem Arial,sans-serif;border:0;border-radius:30px;padding:.85rem 1.5rem;min-height:48px;cursor:pointer}
+  button:disabled{opacity:.6;cursor:wait}
+  :focus-visible{outline:3px solid #a25f70;outline-offset:3px}
+  #status{margin-top:1rem}
+  a{color:#253f47}
+</style>
+</head>
+<body><main>
+<h1>Novedades del blog</h1>
+<p>Recibí nuevos artículos y recursos de psicología. Podés solicitar la baja en cualquier momento.</p>
+<form id="newsletter">
+<label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="given-name" minlength="2" maxlength="80" required>
+<label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+<label class="check"><input id="consentimiento" name="consentimiento" type="checkbox" required><span>Acepto recibir artículos y novedades del blog por email. Sé que puedo darme de baja cuando quiera.</span></label>
+<button id="submit" type="submit">Suscribirme</button>
+</form>
+<p id="status" role="status" aria-live="polite"></p>
+</main>
+<script>
+document.getElementById("newsletter").addEventListener("submit",function(event){
+ event.preventDefault();
+ const form=event.currentTarget;
+ if(!form.reportValidity())return;
+ const button=document.getElementById("submit");
+ const status=document.getElementById("status");
+ button.disabled=true;
+ status.textContent="Registrando tu solicitud…";
+ const datos={nombre:form.nombre.value,email:form.email.value,consentimiento:form.consentimiento.checked};
+ google.script.run
+   .withSuccessHandler(function(res){
+     button.disabled=false;
+     status.textContent=res && res.message ? res.message : "No pudimos confirmar la suscripción.";
+     if(res && res.status==="success") form.reset();
+   })
+   .withFailureHandler(function(err){
+     button.disabled=false;
+     status.textContent="No se pudo registrar la suscripción. Intentá más tarde.";
+   })
+   .registrarSuscripcion(datos);
+});
+</script>
+</body></html>
