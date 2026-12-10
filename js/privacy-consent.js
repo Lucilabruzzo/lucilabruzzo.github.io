@@ -27,7 +27,7 @@
     root.className="lb-cookie-banner";
     root.setAttribute("aria-label","Preferencias de privacidad");
     const link=(location.pathname.includes("/blog/")?"../":"")+"privacy.html";
-    root.innerHTML='<div><strong>Tu privacidad importa.</strong><p>Las estadísticas son opcionales. Podés aceptarlas o rechazarlas sin afectar la navegación. <a href="'+link+'">Política de privacidad</a>.</p></div><div class="lb-cookie-actions"><button type="button" data-consent="reject">Rechazar</button><button type="button" data-consent="accept">Aceptar estadísticas</button></div>';
+    root.innerHTML='<div><strong>Tu privacidad importa.</strong><p>Este sitio utiliza cookies opcionales para analizar visitas y mejorar su funcionamiento. Podés elegir si permitirlas. <a href="'+link+'">Política de privacidad</a>.</p></div><div class="lb-cookie-actions"><button type="button" data-consent="reject">Solo necesarias</button><button type="button" data-consent="accept">Permitir cookies de análisis</button></div>';
     document.body.appendChild(root);
     root.addEventListener("click",e=>{
       const b=e.target.closest("button[data-consent]");if(!b)return;
@@ -35,7 +35,7 @@
       if(value==="accept")enable();else{deleteAnalyticsCookies();if(started)location.reload();}
     });
     const footer=document.querySelector("footer");
-    if(footer){const b=document.createElement("button");b.className="lb-cookie-settings";b.type="button";b.textContent="Preferencias de privacidad";b.addEventListener("click",()=>{root.hidden=false;root.querySelector("button").focus()});footer.appendChild(b);}
+    if(footer){const b=document.createElement("button");b.className="lb-cookie-settings";b.type="button";b.textContent="Configurar cookies";b.addEventListener("click",()=>{root.hidden=false;root.querySelector("button").focus()});footer.appendChild(b);}
     const stored=read();
     if(stored==="accept"){root.hidden=true;enable();}
     else if(stored==="reject")root.hidden=true;
