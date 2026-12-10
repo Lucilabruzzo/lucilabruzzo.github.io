@@ -11,7 +11,8 @@ const WELCOME_DELAY_HOURS = 3;
 
 function doGet() {
   return HtmlService.createHtmlOutputFromFile("Formulario")
-    .setTitle("Novedades del blog · Lucila Bruzzo");
+    .setTitle("Novedades del blog · Lucila Bruzzo")
+    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
 }
 
 function hojaNewsletter_() {
