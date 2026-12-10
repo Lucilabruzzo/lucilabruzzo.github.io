@@ -65,3 +65,14 @@ No fusionar el pull request ni desplegar sin permiso expreso de Lucila.
 - [ ] QA visual real en Codespaces de los nuevos módulos y pruebas en celular.
 - [ ] Probar la apertura del cliente de correo desde el formulario de suscripción. Si se requiere suscripción directa, diseñar y verificar el envío a un backend autorizado.
 - [ ] Verificar dimensiones, foco de teclado y contraste con pruebas en navegador.
+
+## Diagnóstico newsletter y corrección de anchura — 10/12/2026
+- [x] Se revisó el newsletter original en `main`: `fetch` POST con `mode: "no-cors"` al antiguo Google Apps Script, y luego escondía formulario y mostraba éxito sin esperar confirmación.
+- [x] Se conserva el formulario de Novedades en el borrador; actualmente prepara un correo de solicitud, **no añade suscriptores automáticamente**. El endpoint antiguo ya no está activo en la página de pruebas.
+- [ ] Para recuperar una inscripción realmente automática: revisar el `Code.gs` del Apps Script existente, su despliegue y permisos, y confirmar destino Sheets. No es posible verificar la recepción ni arreglar el backend revisando únicamente el HTML del sitio.
+- [ ] Elegir integración verificable con confirmación real de alta y política de baja: proveedor de newsletter con formulario oficial o rediseñar backend Apps Script tras acceder al código.
+- [x] Se corrigió el conflicto de CSS que forzaba el nuevo bloque de tres tarjetas de Sobre mí a ocupar solo la segunda columna.
+- [x] Se ampliaron los contenedores de las páginas interiores y se estandarizaron episodios y recursos descargables.
+- [x] Se corrigió la estructura HTML inválida del listado del impacto emocional de migrar.
+- [x] Revisión estática de las trece páginas tras cambios: sin desbalances de etiquetas principales detectados.
+- [ ] Confirmar los estilos de Sobre mí, Migración y Recursos en vista previa real y móvil.
