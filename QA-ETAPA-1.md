@@ -15,9 +15,9 @@ Esta rama **no está publicada**. Las modificaciones de `main` deben ocurrir ún
 
 ## Comprobaciones manuales pendientes (NO marcar como superadas)
 - [ ] Abrir en móvil y escritorio y revisar que Inicio, Sobre mí, Migración, Recursos, Blog, Contacto, Privacidad y Honorarios se vean correctamente.
-- [ ] Abrir «Ver horarios disponibles» y confirmar que Calendly ofrece la consulta **paga de 50 minutos**, con precio correcto.
-- [ ] Abrir «Reservar entrevista gratuita» y confirmar llamada **gratuita de 20 minutos** en Google Calendar.
-- [ ] Confirmar que el enlace de WhatsApp +45 71 67 92 43 es el contacto profesional vigente.
+- [ ] Abrir «Ver horarios disponibles» y confirmar que Calendly ofrece la consulta **paga de 50 minutos**, con precio correcto (el enlace no pudo inspeccionarse por herramienta web).
+- [ ] Abrir «Reservar entrevista gratuita» y confirmar llamada **gratuita de 20 minutos** en Google Calendar (enlace no inspeccionable por herramienta web).
+- [x] Lucila confirmó que WhatsApp +45 71 67 92 43 sigue siendo su número profesional. Falta comprobar apertura del enlace desde móvil.
 - [ ] Probar el correo con el cliente de email, sin enviar contenido clínico.
 - [ ] En una sesión de navegación privada, rechazar estadísticas: no debe cargarse GA4.
 - [ ] En otra sesión, aceptar estadísticas: debe cargarse una única instancia de GA4.
@@ -25,9 +25,16 @@ Esta rama **no está publicada**. Las modificaciones de `main` deben ocurrir ún
 - [ ] Activar un reproductor Spotify y comprobar que únicamente se carga después del clic.
 - [ ] Confirmar si conviene recuperar el perfil directo de It's Complicated; por ahora el enlace apunta al directorio de Buenos Aires.
 - [ ] Aprobar política de privacidad con una revisión adecuada a los países de atención.
-- [ ] Definir fuente del tipo de cambio EUR/USD/ARS y consecuencias de cancelaciones tardías dentro del pack de 60 días.
+- [x] Lucila confirmó que los importes finales en USD/ARS se comunican individualmente al momento del pago, sin fuente de conversión pública automática.
+- [x] Lucila confirmó que pueden admitirse excepciones a la cancelación con menos de 36 horas según circunstancias. No se presume un cobro automático por cancelación tardía; el criterio de cada situación se aclara antes de contratar.
+- [ ] Verificar que ambas condiciones sean visibles, comprensibles y coherentes con las condiciones informadas al reservar.
 - [ ] Validar navegación con teclado, contraste y ausencia de errores JavaScript.
 - [ ] Confirmar si se necesita restaurar un sistema de newsletter seguro antes de eliminar definitivamente esa funcionalidad.
+
+## Estado de verificación de la rama
+- Se comprobó la presencia de enlaces y los textos aprobados en el código.
+- No se ha ejecutado una prueba interactiva de navegador ni reservas reales.
+- Es importante comprobar la carga de estadísticas y terceros mediante las herramientas de red del navegador, incluyendo al revocar consentimiento.
 
 ## Aprobación
 No fusionar el pull request ni desplegar sin permiso expreso de Lucila.
