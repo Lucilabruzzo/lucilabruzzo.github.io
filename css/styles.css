@@ -1416,3 +1416,59 @@ main.interior-redesign.page-migration .migr-impact-band .container > ul {list-st
 }
 .lb-newsletter .lb-newsletter-link:hover { background:#253f47; transform:translateY(-1px); }
 .lb-newsletter .lb-newsletter-link:focus-visible {outline:3px solid #a25f70;outline-offset:3px;}
+
+/* Editorial review · 2026-12-10 · test branch only */
+.page-about .about-intro-section .container .lb-kicker,
+.page-about .about-perspective-section .lb-kicker {font:700 .78rem/1.4 Arial,sans-serif;letter-spacing:.14em;color:#82617c;margin:0 0 1rem;}
+.page-about .about-intro-section .container h2 {font:400 clamp(2rem,3.2vw,3rem)/1.13 Georgia,serif;max-width:18ch;color:#253f47;margin:0 0 1.5rem;}
+.page-about .therapy-audience-band .lb-audience-heading {max-width:850px;margin:0 0 2.5rem;}
+.page-about .therapy-audience-band .lb-audience-heading>p:last-child {font-size:1.08rem;max-width:65ch;line-height:1.75;}
+.page-about .therapy-audience-band > .container > ul.lb-audience-six {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:1.25rem!important;padding:0!important;margin:2rem 0!important;max-width:none!important;list-style:none!important;}
+.page-about .therapy-audience-band .lb-audience-six > li.lb-audience-card {min-width:0;min-height:250px!important;padding:1.7rem!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;text-align:left!important;gap:.65rem!important;border-radius:24px!important;box-shadow:0 8px 26px #253f470d!important;}
+.page-about .lb-audience-card h3 {font:400 1.42rem/1.25 Georgia,serif;margin:.25rem 0 0;color:#253f47;}
+.page-about .lb-audience-card p {font-size:.97rem;line-height:1.6;margin:0;color:#42595e;}
+.page-about .lb-audience-index {font:700 .75rem Arial,sans-serif;letter-spacing:.14em;color:#84647b;}
+.page-about .lb-audience-symbol {width:45px;height:45px;display:grid;place-items:center;background:#e8e5f2;border-radius:50%;font-size:1.45rem;color:#314c52;}
+.page-migration .migr-impact-band .container,.page-migration .migr-grief-band .container {max-width:1080px!important;}
+.page-migration .migr-impact-band .lb-kicker,.page-migration .migr-grief-band .lb-kicker{letter-spacing:.15em;font-size:.77rem;font-weight:700;color:#82617c;}
+.page-migration .migr-impact-band .list-narrow {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1rem;list-style:none;padding:0;margin:1.8rem 0;}
+.page-migration .migr-impact-band .list-narrow li {padding:1.1rem 1.2rem 1.1rem 2.3rem;background:#fff;border-radius:17px;position:relative;border:1px solid #e6e0e9;}
+.page-migration .migr-impact-band .list-narrow li::before {content:"✳";position:absolute;left:.9rem;color:#82617c;}
+.page-migration .lb-migr-cta {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(230px,.7fr);align-items:center;gap:2.5rem;padding:2.3rem;background:#f7f2ec;border-radius:28px;max-width:1080px;}
+.page-migration .lb-migr-cta h2 {font:400 clamp(1.8rem,3vw,2.7rem)/1.2 Georgia,serif;margin:.4rem 0 1rem;}
+.page-migration .lb-migr-cta-link {display:inline-flex;align-items:center;justify-content:center;padding:1rem 1.2rem;background:#314c52;color:white;border-radius:999px;text-align:center;text-decoration:none;font-weight:700;}
+.page-honorarios .pricing-question {background:#e8edf0;display:flex;flex-direction:column;align-items:start;gap:.85rem;border:1px solid #ccdade;}
+.page-honorarios .pricing-question-icon {width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:1.35rem;color:#314c52;}
+.page-honorarios .pricing-question p {font:400 1.25rem/1.45 Georgia,serif;margin:0;}
+.page-resources .lb-podcast-heading {display:flex;align-items:center;gap:1.4rem;margin:0 0 1.3rem;}
+.page-resources .lb-podcast-mark {width:76px;height:76px;border-radius:24px;display:grid;place-items:center;background:#dcd6e8;color:#314c52;font-size:2.7rem;flex-shrink:0;}
+.page-resources .lb-podcast-lead {font:400 1.35rem/1.5 Georgia,serif;color:#253f47;}
+.page-resources .resources-episode-band .container {max-width:980px;}
+.page-resources .resources-episode-band iframe,.page-migration .migr-podcast-player iframe{display:block;max-width:860px;margin:1.3rem auto;border-radius:12px;}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card {display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:.7rem;}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card h3,
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card p {margin:0;}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card a {margin-top:auto;}
+.lb-instagram-activate {display:block;margin:1.3rem auto;padding:.85rem 1.35rem;background:#f7f2ec;border:1px solid #dcd6e8;border-radius:999px;color:#253f47;font:700 1rem Arial,sans-serif;cursor:pointer;}
+.page-migration .instagram-media,.page-resources .instagram-media {max-width:420px!important;margin:1.2rem auto!important;}
+.page-blog .blog-articles-band {max-width:1100px!important;gap:1.2rem!important;}
+.page-blog .blog-articles-band .blog-card {min-width:0!important;}
+.page-blog .blog-articles-band .blog-card-body {padding:1.3rem 1.5rem!important;}
+.page-blog .blog-articles-band .blog-card h2 {font-size:clamp(1.3rem,2vw,1.75rem)!important;}
+.page-blog .blog-articles-band .blog-cover img {max-height:220px;object-fit:cover;width:100%;}
+.lb-newsletter-embedded {padding:0!important;overflow:hidden;}
+.lb-newsletter-iframe {display:block;width:100%;height:655px;border:0;background:#f7f2ec;}
+.lb-newsletter-embedded .lb-newsletter-notice {padding:0 1.5rem 1.25rem;}
+.lb-contact-option {border-radius:26px!important;}
+.lb-emergency {background:#f7e5e1!important;border-left-color:#ad6c6e!important;}
+.page-contact footer.site-footer {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;}
+@media(max-width:900px){
+ .page-about .therapy-audience-band > .container > ul.lb-audience-six{grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+ .page-migration .lb-migr-cta {grid-template-columns:1fr;}
+}
+@media(max-width:640px){
+ .page-about .therapy-audience-band > .container > ul.lb-audience-six{grid-template-columns:1fr!important;}
+ .page-migration .migr-impact-band .list-narrow{grid-template-columns:1fr;}
+ .lb-newsletter-iframe{height:690px;}
+ .page-contact footer.site-footer{justify-content:center;text-align:center;}
+}
