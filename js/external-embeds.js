@@ -1,11 +1,24 @@
-/* Los reproductores externos se cargan solo tras un clic. */
+/* Spotify: se muestra el reproductor oficial solicitado. Instagram requiere activación explícita. */
 document.addEventListener("DOMContentLoaded",function(){
-  document.querySelectorAll("iframe[data-embed-src]").forEach(function(frame){
-    const url=frame.getAttribute("data-embed-src"), box=document.createElement("div");
-    box.className="lb-embed-prompt";
-    const p=document.createElement("p");p.textContent="Escuchá este episodio de mi podcast. El reproductor de Spotify se carga cuando lo activás.";;
-    const b=document.createElement("button");b.type="button";b.textContent="Escuchar en Spotify";
-    b.addEventListener("click",function(){frame.src=url;frame.hidden=false;box.remove()});
-    box.append(p,b);frame.hidden=true;frame.before(box);
-  });
+ document.querySelectorAll("iframe[data-embed-src]").forEach(function(frame){
+   const src=frame.getAttribute("data-embed-src");
+   if(src && /^https:\/\/open\.spotify\.com\/embed\//.test(src)) {
+     frame.src=src;
+     frame.removeAttribute("data-embed-src");
+     frame.setAttribute("title",frame.getAttribute("title")||"Reproductor de Spotify");
+   }
+ });
+ document.querySelectorAll("blockquote.instagram-media").forEach(function(post){
+   const parent=post.parentElement;
+   if(!parent)return;
+   const btn=document.createElement("button");
+   btn.type="button";btn.className="lb-instagram-activate";
+   btn.textContent="Ver publicación de Instagram";
+   post.hidden=true;parent.insertBefore(btn,post);
+   btn.addEventListener("click",function(){
+     post.hidden=false;btn.remove();
+     if(window.instgrm && window.instgrm.Embeds){window.instgrm.Embeds.process();return;}
+     const script=document.createElement("script");script.src="https://www.instagram.com/embed.js";script.async=true;document.body.appendChild(script);
+   });
+ });
 });
