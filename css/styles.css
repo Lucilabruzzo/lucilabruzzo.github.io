@@ -1405,3 +1405,14 @@ main.interior-redesign.page-migration .migr-impact-band .container > ul {list-st
  main.interior-redesign.page-resources .resources-downloads-band .container{grid-template-columns:1fr!important;}
  main.interior-redesign.page-resources .resources-downloads-band .container > h2{grid-column:1;}
 }
+
+/* Newsletter: verified external Apps Script signup */
+.lb-newsletter .lb-newsletter-link {
+  display:inline-flex; align-items:center; justify-content:center;
+  min-height:48px; padding:.85rem 1.35rem; border-radius:12px;
+  color:#fff; background:#314c52; text-decoration:none;
+  font:700 1rem/1.35 Arial,sans-serif;
+  transition:background-color .2s ease, transform .2s ease;
+}
+.lb-newsletter .lb-newsletter-link:hover { background:#253f47; transform:translateY(-1px); }
+.lb-newsletter .lb-newsletter-link:focus-visible {outline:3px solid #a25f70;outline-offset:3px;}
