@@ -76,3 +76,15 @@ No fusionar el pull request ni desplegar sin permiso expreso de Lucila.
 - [x] Se corrigió la estructura HTML inválida del listado del impacto emocional de migrar.
 - [x] Revisión estática de las trece páginas tras cambios: sin desbalances de etiquetas principales detectados.
 - [ ] Confirmar los estilos de Sobre mí, Migración y Recursos en vista previa real y móvil.
+
+
+## Revisión visual 10-12-2026 (rama de pruebas)
+- Inicio: eliminado el recuadro "¿Todavía no estás segura o seguro?"; se conserva el enlace de llamada gratuita en Contacto y Honorarios.
+- Sobre mí: jerarquía visual mejorada y seis tarjetas descriptivas en #dificultades; comprobar comportamiento responsive y animaciones.
+- Migración: tarjetas de experiencias de adaptación, duelo y CTA a /online-therapy.html#dificultades. Spotify vuelve a iframe oficial; Instagram se activa con clic.
+- Honorarios: mensaje de contacto, "Sin cargo", transferencias SEPA/ACH y eliminación de frase sobre conversión.
+- Recursos: nueva cabecera de podcast, Spotify oficial, alineación de descargables y CTA WhatsApp específico.
+- Blog: proporciones ajustadas e iframe de Google Apps Script; **bloqueado hasta activar explícitamente HtmlService.XFrameOptionsMode.ALLOWALL y desplegar nueva versión en el proyecto original de Apps Script**. Verificar desde Codespace; no asumir que el iframe funciona solo por existir en HTML.
+- Contacto: modalidad Palermo/Balvanera, tarjetas más redondeadas, pie horizontal y urgencias de tono diferenciado.
+- Pendiente: verificar cargas de Instagram y Spotify en navegador real y revisar la privacidad de contenido de terceros antes de publicar.
+- Pendiente: no fusionar PR #1 ni actualizar web pública sin aprobación.
