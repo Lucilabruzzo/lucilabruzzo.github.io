@@ -11,13 +11,7 @@
   
   <!-- Google Analytics -->
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D1Y4N6KXMT"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-D1Y4N6KXMT');
-  </script>
+  
 
 </head>
 
@@ -29,6 +23,7 @@
       <li><a href="index.html">Inicio</a></li>
       <li><a href="online-therapy.html">Sobre mí</a></li>
       <li><a href="migration-therapy.html">Migración</a></li>
+      <li><a href="honorarios.html">Honorarios</a></li>
       <li><a href="resources.html">Recursos</a></li>
       <li><a href="blog.html">Blog</a></li>
       <li><a href="contact.html">Contacto</a></li>
@@ -89,51 +84,13 @@
 
 <br><br><br>
 
-<section class="newsletter fade-in editorial-band blog-newsletter-band">
-  <div class="container newsletter-box">
-    <h2>Suscribite al newsletter</h2>
-    <p>Recibí nuevas entradas del blog y materiales sobre psicología y migración.</p>
-
-    <form id="newsletter-form"> 
-      <input
-        type="text"
-        name="nombre"
-        placeholder="Tu nombre"
-        required
-      >
-
-      <input
-        type="email"
-        name="email"
-        placeholder="Tu correo electrónico"
-        required
-      >
-
-      <label class="consent">
-        <input type="checkbox" required>
-        Acepto recibir correos sobre psicología y migración.
-      </label>
-
-      <button type="submit">Suscribirme</button>
-    </form>
-
-    <p id="form-message" style="display:none;">
-      ✨ Gracias por suscribirte. Pronto vas a recibir novedades.
-    </p>
-  </div>
-</section>
+<section class="newsletter fade-in editorial-band blog-newsletter-band"><div class="container newsletter-box"><h2>Novedades del blog</h2><p>Por el momento no hay una suscripción activa. Podés leer las publicaciones o escribirme por <a href="mailto:lucilabruzzo@gmail.com?subject=Consulta%20sobre%20el%20blog">correo electrónico</a>.</p></div></section>
 
 
     
 
     
-<section>
-  <!-- Principio del widget de globo de Calendly -->
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-<script type="text/javascript">window.onload = function() { Calendly.initBadgeWidget({ url: 'https://calendly.com/lucilabruzzo/50min', text: 'Agendar una entrevista', color: '#314c52', textColor: '#ffffff', branding: true }); }</script>
-<!-- Final del widget de globo de Calendly -->
-</section>
+<section class="lb-quick-booking"><a href="https://calendly.com/lucilabruzzo/50min" target="_blank" rel="noopener noreferrer">Ver horarios disponibles</a></section>
     
   </main>
 
@@ -147,53 +104,12 @@
     </p>
   </footer>
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
 
-  // ===== FADE IN =====
-  const faders = document.querySelectorAll('.fade-in');
-  const appearOptions = { threshold: 0.2 };
-
-  const appearOnScroll = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
-    });
-  }, appearOptions);
-
-  faders.forEach(fader => appearOnScroll.observe(fader));
-
-  // ===== NEWSLETTER =====
-  const form = document.getElementById("newsletter-form");
-  const message = document.getElementById("form-message");
-
-  if(form){
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      const data = {
-        nombre: form.nombre.value,
-        email: form.email.value
-      };
-
-      fetch("https://script.google.com/macros/s/AKfycbw8FcDLeBVTGNGqDKUuC-_GE99ib-OQhhOaxTjjo_lCwHKGzxkI8IzYoBG-8ToPUTr5sw/exec", {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data)
-      });
-
-      form.style.display = "none";
-      message.style.display = "block";
-    });
-  }
-
-});
-</script>
 
 
   
 <script defer src="js/site-enhancements.js"></script>
+<script defer src="js/privacy-consent.js"></script>
+<script defer src="js/external-embeds.js"></script>
 </body>
 </html>
