@@ -1320,3 +1320,88 @@ body main.interior-redesign.page-about > section.editorial-band.about-next-step-
  .lb-contact-facts p {grid-template-columns:1fr;gap:.2rem;}
  .lb-newsletter-form {padding:1.3rem;}
 }
+
+
+/* Ronda visual: resolver reglas de grilla heredadas y unificar páginas interiores */
+main.interior-redesign.page-about > section.lb-online-how > .container {
+  display:block!important; width:min(100%,1140px)!important; max-width:1140px!important;
+  margin-inline:auto!important; padding:0!important;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-section-heading {
+  display:block!important; width:min(100%,760px); max-width:760px!important;
+  margin:0 auto 2.5rem!important; text-align:center!important; grid-column:auto!important;
+  grid-row:auto!important;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-section-heading h2 {
+  max-width:none!important; text-align:center!important; margin:.5rem auto 1rem!important;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-section-heading h2::after {
+  margin:1rem auto 1.5rem!important;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-section-heading p {
+  text-align:center!important;margin-inline:auto!important;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-online-grid {
+  display:grid!important; width:100%!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:1.25rem; grid-column:auto!important;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-online-card {
+  min-width:0!important; box-sizing:border-box; text-align:left!important;
+  width:auto!important; height:100%;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-online-card h3 {
+  font-size:clamp(1.25rem,1.6vw,1.55rem);hyphens:none;overflow-wrap:normal;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-online-card p {line-height:1.6;}
+/* Páginas interiores: ancho compartido y alineación consistente */
+main.interior-redesign.page-about > section.editorial-band > .container,
+main.interior-redesign.page-migration > section.editorial-band > .container,
+main.interior-redesign.page-resources > section.editorial-band > .container {
+  max-width:1140px;box-sizing:border-box;
+}
+main.interior-redesign.page-migration .migr-intro-band > .container,
+main.interior-redesign.page-resources .resources-intro-band > .container {
+  margin-inline:auto!important;max-width:860px!important;
+}
+main.interior-redesign.page-migration .migr-podcast-note > .container,
+main.interior-redesign.page-migration .migr-podcast-player > .container,
+main.interior-redesign.page-resources .resources-podcast-band > .container,
+main.interior-redesign.page-resources .resources-episode-band > .container {
+  width:100%;max-width:940px!important;margin-inline:auto!important;
+}
+main.interior-redesign.page-resources .resources-episode-band .container {
+  border-radius:24px;background:white;padding:clamp(1.25rem,3vw,2rem)!important;
+  box-shadow:0 8px 25px #253f470b;
+}
+main.interior-redesign.page-resources .resources-episode-band .container > h3 {
+  font:400 clamp(1.45rem,2.3vw,1.85rem)/1.25 Georgia,serif;color:#253f47;margin:0 0 .75rem;
+}
+main.interior-redesign.page-resources .resources-episode-band .container p {margin:0 0 1rem;}
+main.interior-redesign.page-resources .resources-downloads-band .container {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;align-items:stretch;
+}
+main.interior-redesign.page-resources .resources-downloads-band .container > h2 {
+  grid-column:1/-1;max-width:none;margin-bottom:.5rem;
+}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card {
+  background:#f2f0f8;border:1px solid #e5e0e9;border-radius:22px;
+  padding:clamp(1.35rem,2.5vw,2rem);display:flex;flex-direction:column;gap:.8rem;min-width:0;
+}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card h3 {
+  font:400 clamp(1.3rem,2vw,1.65rem)/1.3 Georgia,serif;color:#253f47;margin:0;
+}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card p {margin:0;}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card a {
+  margin-top:auto;font-weight:700;color:#253f47;
+}
+main.interior-redesign.page-migration .migr-podcast-note {padding-bottom:1rem!important;}
+main.interior-redesign.page-migration .migr-podcast-player {padding-top:0!important;}
+main.interior-redesign.page-migration .migr-podcast-note .container > h2,
+main.interior-redesign.page-migration .migr-podcast-note .container > p {max-width:800px!important;}
+main.interior-redesign.page-migration .migr-impact-band .container > ul {list-style-position:outside;}
+@media(max-width:900px){
+ main.interior-redesign.page-about > section.lb-online-how .lb-online-grid{grid-template-columns:1fr!important;}
+ main.interior-redesign.page-resources .resources-downloads-band .container{grid-template-columns:1fr!important;}
+ main.interior-redesign.page-resources .resources-downloads-band .container > h2{grid-column:1;}
+}
