@@ -51,3 +51,17 @@ No fusionar el pull request ni desplegar sin permiso expreso de Lucila.
 - [ ] Probar en Codespaces, después de actualizar con `git pull --ff-only`, la insignia oficial, contraste, mobile, la página Honorarios y el reproductor Spotify.
 - [ ] Verificar que la insignia oficial no falle al cargar por la URL del proveedor; requiere acción voluntaria del visitante para evitar cargas externas de terceros no solicitadas.
 - [ ] Validar jurídicamente el texto de Condiciones de atención antes de publicar.
+
+## Ronda visual aprobada — contacto A, cierre B y novedades del blog
+- [x] Terapia online presenta tres tarjetas sobre privacidad, facilidad de horarios y alternativa presencial en CABA.
+- [x] Contacto ahora tiene estructura editorial en dos columnas y cuatro opciones (consulta paga, intro gratuita, WhatsApp y email).
+- [x] Se quitó el botón suelto del final de Contacto y Blog.
+- [x] Recursos termina con una banda petrol con una sola acción de WhatsApp.
+- [x] El bloque se titula «Novedades del blog» y recupera un formulario visible.
+- [x] El formulario solicita la inscripción mediante correo: **no** envía información automáticamente al sistema de newsletter ni afirma que se realizó el alta. Hace falta un proveedor verificable o conectar un backend con respuesta confirmada si se desea inscripción automática.
+- [x] Contacto incorpora la línea para CABA Salud Mental Responde 0800-333-1665, además de 911 y 0800-999-0091.
+- [x] Se corrigió específicamente el contraste del texto de la tarjeta azul petróleo de Honorarios.
+- [x] Revisión estática de trece páginas: balance de elementos HTML relevantes y enlaces locales sin errores detectados.
+- [ ] QA visual real en Codespaces de los nuevos módulos y pruebas en celular.
+- [ ] Probar la apertura del cliente de correo desde el formulario de suscripción. Si se requiere suscripción directa, diseñar y verificar el envío a un backend autorizado.
+- [ ] Verificar dimensiones, foco de teclado y contraste con pruebas en navegador.
