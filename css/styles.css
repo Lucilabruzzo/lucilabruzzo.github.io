@@ -1849,3 +1849,37 @@ main.interior-redesign.page-blog .blog-newsletter-band .lb-kicker {
  font-size:var(--type-kicker)!important;
  letter-spacing:.15em!important;font-weight:700!important;
 }
+
+/* Contacto: aviso pequeño, integrado al pie y sin efecto de ventana emergente. */
+main.interior-redesign.page-contact aside.lb-emergency.lb-emergency-compact{
+ width:calc(100% - 3rem)!important;
+ max-width:1120px!important;
+ margin:1.7rem auto 2.4rem!important;
+ padding:1rem 1.25rem!important;
+ display:flex!important;flex-direction:row!important;align-items:flex-start!important;
+ gap:.9rem!important;background:#f9f0ec!important;
+ border:1px solid #ebd6d1!important;border-left:3px solid #ba807c!important;
+ border-radius:16px!important;box-shadow:none!important;color:#34494c!important;
+}
+main.page-contact .lb-emergency-compact .lb-emergency-icon{
+ display:inline-grid;place-items:center;flex:0 0 24px;width:24px;height:24px;
+ border:1.5px solid #a56563;border-radius:50%;color:#8a4c4c;
+ font:bold .82rem/1 var(--type-body,Arial,sans-serif);
+ margin-top:.05rem;
+}
+main.page-contact .lb-emergency-compact .lb-emergency-content{min-width:0;flex:1;}
+main.page-contact .lb-emergency-compact h2{
+ font:700 .87rem/1.45 var(--type-body,Arial,sans-serif)!important;
+ letter-spacing:0!important;color:#734747!important;
+ margin:0 0 .24rem!important;
+}
+main.page-contact .lb-emergency-compact p{
+ font:400 .84rem/1.6 var(--type-body,Arial,sans-serif)!important;
+ color:#4b565a!important;margin:0!important;
+}
+main.page-contact .lb-emergency-compact a{color:#734747!important;font-weight:700;text-underline-offset:2px;}
+@media(max-width:640px){
+ main.interior-redesign.page-contact aside.lb-emergency.lb-emergency-compact{
+ width:calc(100% - 2rem)!important;padding:.9rem 1rem!important;
+ }
+}
