@@ -1826,3 +1826,26 @@ main.interior-redesign.page-resources .resources-cta-band .lb-cta-band .lb-kicke
 @media(max-width:640px){
  :root{--type-hero:clamp(2.4rem,8vw,3.1rem);--type-section:clamp(1.85rem,6vw,2.4rem);--type-card:1.32rem;--type-body-size:.98rem;--type-lead:1.05rem;}
 }
+
+/* H1 de las cabeceras interiores (fuera del elemento main). */
+body > header.hero > h1 {
+ font-family:var(--type-display)!important;
+ font-size:var(--type-hero)!important;
+ font-weight:400!important;letter-spacing:-.032em!important;
+ line-height:1.12!important;color:var(--type-ink)!important;
+}
+/* Encabezados de presentación de Sobre mí y títulos de listas laterales. */
+main.interior-redesign.page-about .about-intro-section h2,
+main.interior-redesign.page-about .about-perspective-section h2,
+main.interior-redesign.page-migration .migr-podcast-note h2,
+main.interior-redesign.page-resources .resources-podcast-band h2 {
+ font-family:var(--type-display)!important;
+ font-size:var(--type-section)!important;line-height:1.18!important;
+ font-weight:400!important;letter-spacing:-.025em!important;
+}
+/* Evitar que la tipografía de párrafo global se aplique a las etiquetas. */
+main.interior-redesign.page-resources .resources-cta-band .lb-cta-band .lb-kicker,
+main.interior-redesign.page-blog .blog-newsletter-band .lb-kicker {
+ font-size:var(--type-kicker)!important;
+ letter-spacing:.15em!important;font-weight:700!important;
+}
