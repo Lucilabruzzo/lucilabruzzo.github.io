@@ -88,3 +88,10 @@ No fusionar el pull request ni desplegar sin permiso expreso de Lucila.
 - Contacto: modalidad Palermo/Balvanera, tarjetas más redondeadas, pie horizontal y urgencias de tono diferenciado.
 - Pendiente: verificar cargas de Instagram y Spotify en navegador real y revisar la privacidad de contenido de terceros antes de publicar.
 - Pendiente: no fusionar PR #1 ni actualizar web pública sin aprobación.
+
+## Corrección visual 11-12-2026 (sin publicar)
+- Sobre mí: centrar cabecera de temas; eliminar tres tarjetas redundantes anteriores; nueva sección de tres tarjetas Google Meet/ES-EN/migración.
+- Blog: fondo de artículos a ancho total, grilla interior centrada y tarjetas proporcionadas; eliminado el texto "abrilo directamente". **El formulario incrustado está bloqueado por política de iframe hasta modificar doGet() en el proyecto Apps Script original con setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL) y actualizar el deployment existente. No declarar esta parte validada antes de prueba real.**
+- Recursos: se sobreescriben reglas de contraste del CTA para garantizar blanco sobre verde y se ajusta escala.
+- Contacto: las cuatro tarjetas pasan a ser filas horizontales con icono a la izquierda y flecha a la derecha, en lugar de una grilla cuadrada.
+- Validación estática: conteos de etiquetas HTML emparejados para estas cuatro páginas. Pendiente navegador desktop y móvil y revisión final de diseño.
