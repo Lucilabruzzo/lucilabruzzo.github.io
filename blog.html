@@ -7,7 +7,7 @@
   <meta
     name="description"
     content="Lucila Bruzzo, psicóloga. Terapia online para personas migrantes, expatriadas y en procesos de cambio. Acompañamiento psicológico en español e inglés."/>
-  <link rel="stylesheet" href="css/styles.css?v=20261211-layout-fix" />
+  <link rel="stylesheet" href="css/styles.css?v=20261211-newsletter-native" />
 
   
   <!-- Google Analytics -->
@@ -90,10 +90,17 @@
       <h2 id="newsletter-title">Novedades del blog</h2>
       <p>Recibí nuevos artículos y recursos de psicología por correo. La suscripción es gratuita y podés solicitar la baja cuando quieras.</p>
     </div>
-    <div class="lb-newsletter-form lb-newsletter-embedded" aria-label="Formulario de suscripción">
-      <iframe title="Suscribirme a las novedades del blog" class="lb-newsletter-iframe" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://script.google.com/macros/s/AKfycbzof7enlYACl-CQL-ID919y7AZ958QLr32NnCVvOxdETX81KCKtmZDMvbghjiQ_WEPKhg/exec"></iframe>
-      <p class="lb-newsletter-notice">Completá tu nombre, correo y consentimiento para recibir novedades. <a href="privacy.html">Privacidad</a>.</p>
-    </div>
+    <form id="newsletter-form" class="lb-newsletter-form lb-newsletter-native" aria-label="Formulario de suscripción" novalidate>
+      <label for="newsletter-name">Tu nombre</label>
+      <input id="newsletter-name" name="nombre" type="text" autocomplete="given-name" minlength="2" maxlength="80" required placeholder="Tu nombre">
+      <label for="newsletter-email">Tu correo electrónico</label>
+      <input id="newsletter-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="tu@email.com">
+      <label class="lb-newsletter-consent" for="newsletter-consent"><input id="newsletter-consent" name="consentimiento" type="checkbox" required>
+      <span>Acepto recibir artículos y novedades del blog por email. Sé que puedo solicitar la baja cuando quiera.</span></label>
+      <div class="lb-newsletter-controls"><button type="submit" id="newsletter-submit">Suscribirme</button></div>
+      <p id="newsletter-status" class="lb-newsletter-status" role="status" aria-live="polite"></p>
+      <p class="lb-newsletter-notice">Solo recibirás correos relacionados con el blog. <a href="privacy.html">Privacidad</a>.</p>
+    </form>
   </div>
 </section>
 
@@ -122,5 +129,6 @@
 <script defer src="js/site-enhancements.js"></script>
 <script defer src="js/privacy-consent.js"></script>
 <script defer src="js/external-embeds.js"></script>
+<script defer src="js/newsletter-request.js?v=20261211-inline"></script>
 </body>
 </html>
