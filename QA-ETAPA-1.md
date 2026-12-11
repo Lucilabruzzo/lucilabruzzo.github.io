@@ -95,3 +95,10 @@ No fusionar el pull request ni desplegar sin permiso expreso de Lucila.
 - Recursos: se sobreescriben reglas de contraste del CTA para garantizar blanco sobre verde y se ajusta escala.
 - Contacto: las cuatro tarjetas pasan a ser filas horizontales con icono a la izquierda y flecha a la derecha, en lugar de una grilla cuadrada.
 - Validación estática: conteos de etiquetas HTML emparejados para estas cuatro páginas. Pendiente navegador desktop y móvil y revisión final de diseño.
+
+## 11-12-2026: revisión con capturas (pendiente validación en navegador)
+- Blog: grilla centrada y banda full-width, CSS con selectores específicos; nueva URL de CSS evita caché de navegador.
+- Contacto: tarjetas reestructuradas por CSS como lista de cuatro rectángulos horizontales.
+- Honorarios: eliminado el pequeño aside de la cabecera; mensaje integrado en CTA final.
+- Migración: prioridad de especificidad para padding real de los elementos de la lista.
+- **BLOQUEO IMPORTANTE:** informes de Google Issue Tracker #532894622 y #532860188 de julio de 2026 indican que el iframe de Apps Script puede ser bloqueado aun con HtmlService.XFrameOptionsMode.ALLOWALL. El iframe actual NO está validado ni debe considerarse solución. Recomendación: sustituir por formulario embebible de Google Forms conectado a datos controlados, o un backend compatible con CORS y respuesta verificable, tras autorización explícita del usuario. No afirmar éxito de suscripción si no hay confirmación del servidor. No hacer deploy de la web hasta resolverlo.
