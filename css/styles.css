@@ -1621,8 +1621,18 @@ main.interior-redesign.page-migration > section.migr-impact-band > .container > 
 main.interior-redesign.page-migration > section.migr-impact-band > .container > ul.list-narrow > li::before {
  position:absolute!important;left:1.1rem!important;top:1.2rem!important;
 }
-.page-honorarios .pricing-hero {grid-template-columns:minmax(0,1fr)!important;max-width:810px;}
-.page-honorarios .pricing-hero-copy {width:100%;}
+/* Mismo eje izquierdo para cabecera y planes: quitar restricción centrada de 810px. */
+.page-honorarios .pricing-layout > .pricing-hero {
+ grid-template-columns:minmax(0,1fr)!important;
+ width:100%!important;max-width:none!important;margin:0!important;
+ padding:clamp(3.5rem,6vw,5.5rem) 0 clamp(3.5rem,5vw,4.5rem)!important;
+ justify-items:start!important;box-sizing:border-box!important;
+}
+.page-honorarios .pricing-layout > .pricing-hero .pricing-hero-copy {
+ width:100%!important;max-width:840px!important;margin:0!important;
+}
+.page-honorarios .pricing-layout > .pricing-hero h1 {max-width:14ch!important;}
+
 @media(max-width:900px) {
  main.interior-redesign.page-contact .lb-contact-section .lb-contact-layout {
  grid-template-columns:1fr!important;
