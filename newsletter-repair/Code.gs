@@ -9,10 +9,51 @@
 const NEWSLETTER_SHEET = "Sheet1";
 const WELCOME_DELAY_HOURS = 3;
 
-function doGet() {
+/**
+ * El formulario HTML sigue disponible en /exec para pruebas y compatibilidad.
+ * El sitio estático consulta únicamente un recibo opaco mediante JSONP.
+ * No se exponen nombres ni direcciones de correo en esta consulta.
+ */
+function doGet(e) {
+  const receipt = String(e && e.parameter && e.parameter.receipt || "");
+  if (/^[a-f0-9]{32}$/.test(receipt)) {
+    const value = CacheService.getScriptCache().get("newsletter:" + receipt);
+    let status = "pending";
+    if (value === "success" || value === "exists" || value === "error") status = value;
+    return ContentService
+      .createTextOutput("window.newsletterReceiptCallback(" + JSON.stringify({receipt:receipt, status:status}) + ");")
+      .setMimeType(ContentService.MimeType.JAVASCRIPT);
+  }
   return HtmlService.createHtmlOutputFromFile("Formulario")
-    .setTitle("Novedades del blog · Lucila Bruzzo")
-    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+    .setTitle("Novedades del blog · Lucila Bruzzo");
+}
+
+/**
+ * Recepción del formulario integrado en GitHub Pages.
+ * Es un POST simple; la lectura del resultado se hace por recibo JSONP.
+ * No usar fetch(no-cors) como prueba de éxito.
+ */
+function doPost(e) {
+  const p = e && e.parameter || {};
+  const receipt = String(p.receipt || "");
+  if (!/^[a-f0-9]{32}$/.test(receipt)) {
+    return ContentService.createTextOutput("Invalid receipt").setMimeType(ContentService.MimeType.TEXT);
+  }
+  let status;
+  try {
+    const result = registrarSuscripcion({
+      nombre: p.nombre,
+      email: p.email,
+      consentimiento: p.consentimiento === "true"
+    });
+    status = result && result.status === "success" ? "success" : "exists";
+  } catch (err) {
+    console.error("No se pudo registrar la suscripción:", err);
+    status = "error";
+  }
+  CacheService.getScriptCache().put("newsletter:" + receipt, status, 600);
+  return ContentService.createTextOutput(JSON.stringify({received:true}))
+    .setMimeType(ContentService.MimeType.JSON);
 }
 
 function hojaNewsletter_() {
