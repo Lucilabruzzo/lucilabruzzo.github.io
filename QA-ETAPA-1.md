@@ -102,3 +102,27 @@ No fusionar el pull request ni desplegar sin permiso expreso de Lucila.
 - Honorarios: eliminado el pequeño aside de la cabecera; mensaje integrado en CTA final.
 - Migración: prioridad de especificidad para padding real de los elementos de la lista.
 - **BLOQUEO IMPORTANTE:** informes de Google Issue Tracker #532894622 y #532860188 de julio de 2026 indican que el iframe de Apps Script puede ser bloqueado aun con HtmlService.XFrameOptionsMode.ALLOWALL. El iframe actual NO está validado ni debe considerarse solución. Recomendación: sustituir por formulario embebible de Google Forms conectado a datos controlados, o un backend compatible con CORS y respuesta verificable, tras autorización explícita del usuario. No afirmar éxito de suscripción si no hay confirmación del servidor. No hacer deploy de la web hasta resolverlo.
+
+## Auditoría de tipografía · 11-12-2026 · rama de pruebas
+
+**Alcance revisado:** `index.html`, `online-therapy.html`, `migration-therapy.html`, `honorarios.html`, `resources.html`, `blog.html`, `contact.html` y `css/styles.css`.
+
+**Hallazgos del código antes de la corrección:**
+- Hoja global con ~692 bloques CSS y reglas históricas superpuestas (base original Georgia, luego Arial en `body`; diversos `font` y `font-size` por sección).
+- En Inicio, títulos de sección `clamp(1.85rem,3.3vw,3rem)`, párrafos `1.055rem`, tarjetas `1.65rem`; en interiores, títulos de sección `clamp(1.8rem,3.1vw,2.9rem)`.
+- Sobre mí: encabezado de `Tu próximo paso` hasta `3.8rem` y párrafo hasta `1.48rem`, frente a `1.42rem` para H3 de las seis tarjetas de dificultades y hasta `1.6rem` para H3 de los pasos de terapia online.
+- Blog: títulos de las tarjetas se reescalaban desde varios selectores, uno posterior a `1.75rem`; Recursos y Contacto tenían valores específicos distintos.
+- Uso mixto de tamaños fijos `px`/`rem` y `clamp()`, además de `font` shorthand de alta especificidad. El tamaño de headings según rol era inconsistente.
+
+**Sistema unificado implementado al final de CSS:**
+- Fuentes: títulos Georgia; párrafos, interfaz y labels Arial/Helvetica.
+- Hero / h1: `clamp(2.75rem,4.5vw,4.4rem)`.
+- Encabezados de sección / CTA: `clamp(2rem,3vw,2.9rem)`.
+- Encabezados de tarjetas: `clamp(1.32rem,1.75vw,1.55rem)`.
+- Párrafos: `1rem`, 1.7 de interlineado; introducciones `clamp(1.06rem,1.35vw,1.13rem)`.
+- Metadatos: `.89rem`; kicker en mayúsculas `.77rem`, negrita, tracking `.15em`.
+- Variables para móviles <=640px; botón primario y contraste de CTA preservados.
+- Se renovó `?v=20261211-type-system` en todos los HTML para invalidar la caché del CSS.
+- Eliminado badge duplicado de It’s Complicated de Inicio, conservado en Sobre mí.
+
+**Verificaciones realizadas:** balance estático de etiquetas HTML `div`, `section`, `main`, `article`, `form` correcto en las siete páginas; versión de CSS idéntica en todas. **Pendiente:** abrir en vista previa desktop y móvil, medir con DevTools los valores computed de los títulos y tarjetas, revisar saltos de línea y contrastes. No publicar ni fusionar sin aprobación.
