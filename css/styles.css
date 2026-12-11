@@ -1883,3 +1883,28 @@ main.page-contact .lb-emergency-compact a{color:#734747!important;font-weight:70
  width:calc(100% - 2rem)!important;padding:.9rem 1rem!important;
  }
 }
+
+/* Recursos: catálogo ampliado, encabezado y nota con ancho completo. */
+main.interior-redesign.page-resources .resources-downloads-band .container > .lb-downloads-intro{
+ grid-column:1/-1!important;max-width:67ch!important;margin:0 0 .65rem!important;
+ padding:0!important;background:transparent!important;border-radius:0!important;
+ font-size:1.02rem!important;line-height:1.7!important;
+}
+main.interior-redesign.page-resources .resources-downloads-band .container > .lb-downloads-disclaimer{
+ grid-column:1/-1!important;margin:1.2rem 0 0!important;
+ padding:1rem 1.25rem!important;background:#f7f2ec!important;border-radius:14px!important;
+ color:#40575e!important;font-size:.89rem!important;line-height:1.6!important;
+}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card{
+ justify-content:flex-start!important;min-height:245px!important;
+}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card .lb-kicker{
+ font-size:.72rem!important;letter-spacing:.13em!important;
+}
+main.interior-redesign.page-resources .resources-downloads-band .lb-download-card a{
+ display:inline-flex!important;align-items:center!important;gap:.35rem!important;
+ text-underline-offset:4px!important;
+}
+@media(max-width:900px){
+ main.interior-redesign.page-resources .resources-downloads-band .lb-download-card {min-height:0!important;}
+}
