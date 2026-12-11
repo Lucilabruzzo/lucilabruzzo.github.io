@@ -1705,3 +1705,124 @@ main.page-blog .lb-newsletter-native .lb-newsletter-status[data-state="success"]
 main.page-blog .lb-newsletter-native .lb-newsletter-notice{
  margin:.65rem 0 0!important;padding:0!important;font-size:.79rem!important;line-height:1.55!important;
 }
+
+/* ==========================================================
+   SISTEMA TIPOGRÁFICO COMPARTIDO · DICIEMBRE 2026
+   Titulares: Georgia | lectura/interfaz: Arial/Helvetica
+   Escala: hero > sección > tarjeta > párrafo > metadatos.
+   Aplica a Inicio, Sobre mí, Migración, Recursos, Blog,
+   Contacto y Honorarios. Mantener tamaños fluidos coherentes.
+   ========================================================== */
+:root {
+ --type-display: Georgia, "Times New Roman", serif;
+ --type-body: Arial, Helvetica, sans-serif;
+ --type-hero: clamp(2.75rem, 4.5vw, 4.4rem);
+ --type-section: clamp(2rem, 3vw, 2.9rem);
+ --type-card: clamp(1.32rem, 1.75vw, 1.55rem);
+ --type-body-size: 1rem;
+ --type-lead: clamp(1.06rem, 1.35vw, 1.13rem);
+ --type-small: .89rem;
+ --type-kicker: .77rem;
+ --type-ink: #253f47;
+ --type-muted: #3f545a;
+ --type-line: 1.7;
+}
+body {font-family:var(--type-body);font-size:var(--type-body-size);line-height:var(--type-line);}
+body p,body li{font-family:var(--type-body);}
+.home-main .home-section h2,
+main.interior-redesign .editorial-band h2,
+.page-honorarios .pricing-section-head h2,
+.page-honorarios .pricing-payment h2,
+.page-honorarios .pricing-final h2 {
+ font-family:var(--type-display)!important;
+ font-size:var(--type-section)!important;font-weight:400!important;
+ line-height:1.18!important;letter-spacing:-.025em!important;color:var(--type-ink)!important;
+}
+.home-main .hero-new h1,
+main.interior-redesign .hero h1,
+.page-honorarios .pricing-hero h1,
+main.page-contact .lb-contact-intro h1 {
+ font-family:var(--type-display)!important;
+ font-size:var(--type-hero)!important;font-weight:400!important;
+ line-height:1.12!important;letter-spacing:-.032em!important;color:var(--type-ink)!important;
+}
+.home-main .area-card h3,
+main.interior-redesign.page-about .lb-audience-six > li.lb-audience-card h3,
+main.interior-redesign.page-about > section.lb-online-how .lb-online-card h3,
+main.interior-redesign.page-about .therapy-method-band h3,
+main.interior-redesign.page-resources .lb-download-card h3,
+main.interior-redesign.page-resources .resources-episode-band .container h3,
+main.interior-redesign.page-blog .blog-card h2,
+main.interior-redesign.page-contact a.lb-contact-option strong,
+.page-honorarios .pricing-payment-aside h3 {
+ font-family:var(--type-display)!important;
+ font-size:var(--type-card)!important;font-weight:400!important;
+ line-height:1.3!important;letter-spacing:-.015em!important;color:var(--type-ink)!important;
+}
+main.interior-redesign.page-blog .blog-articles-section .blog-card h2{
+ font-size:var(--type-card)!important;line-height:1.3!important;
+}
+main.interior-redesign.page-about > section.about-next-step-band h2,
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band h2,
+main.interior-redesign.page-resources .resources-cta-band .lb-cta-band h2,
+main.interior-redesign.page-migration .lb-migr-cta h2 {
+ font-family:var(--type-display)!important;
+ font-size:var(--type-section)!important;line-height:1.18!important;
+ font-weight:400!important;letter-spacing:-.025em!important;
+}
+.home-main .home-section p,
+main.interior-redesign .editorial-band p,
+main.interior-redesign .editorial-band li,
+main.interior-redesign.page-about .lb-audience-six > li.lb-audience-card p,
+main.interior-redesign.page-about > section.lb-online-how .lb-online-card p,
+main.interior-redesign.page-migration .migr-impact-band .list-narrow li,
+main.interior-redesign.page-blog .blog-card p,
+main.interior-redesign.page-resources .lb-download-card p,
+main.page-contact .lb-contact-intro>p:not(.lb-kicker),
+main.page-contact a.lb-contact-option small,
+.page-honorarios .pricing-card > p:not(.pricing-card-label),
+.page-honorarios .pricing-payment p,
+.page-honorarios .pricing-final > p:not(.pricing-kicker) {
+ font-family:var(--type-body)!important;
+ font-size:var(--type-body-size)!important;line-height:var(--type-line)!important;
+ font-weight:400!important;letter-spacing:normal!important;
+}
+.home-main .approach-grid p,
+main.interior-redesign.page-about .lb-audience-heading > p:last-child,
+main.interior-redesign.page-about > section.lb-online-how .lb-section-heading > p:last-child {
+ font-size:var(--type-lead)!important;
+}
+body main.interior-redesign.page-about > section.editorial-band.about-next-step-band .container > p:not(.eyebrow){
+ font:400 var(--type-lead)/1.75 var(--type-body)!important;
+}
+.home-main .eyebrow,
+main.interior-redesign .lb-kicker,
+main.interior-redesign .eyebrow,
+.page-honorarios .pricing-kicker,
+main.page-contact .lb-kicker {
+ font:700 var(--type-kicker)/1.4 var(--type-body)!important;
+ letter-spacing:.15em!important;text-transform:uppercase!important;
+}
+main.page-contact a.lb-contact-option small,
+.page-honorarios .pricing-card .pricing-small,
+main.page-blog .lb-newsletter-notice{
+ font-size:var(--type-small)!important;line-height:1.55!important;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-online-card h3 {
+ font-size:var(--type-card)!important;
+}
+main.interior-redesign.page-about > section.lb-online-how .lb-online-card p,
+main.interior-redesign.page-about .lb-audience-six > li.lb-audience-card p {
+ font-size:var(--type-body-size)!important;
+}
+/* Evitar que el CTA oscuro de Recursos herede tinta oscura. */
+main.interior-redesign.page-resources .resources-cta-band .lb-cta-band h2,
+main.interior-redesign.page-resources .resources-cta-band .lb-cta-band p{
+ color:#fff!important;
+}
+main.interior-redesign.page-resources .resources-cta-band .lb-cta-band .lb-kicker{
+ color:#d9e9e5!important;
+}
+@media(max-width:640px){
+ :root{--type-hero:clamp(2.4rem,8vw,3.1rem);--type-section:clamp(1.85rem,6vw,2.4rem);--type-card:1.32rem;--type-body-size:.98rem;--type-lead:1.05rem;}
+}
