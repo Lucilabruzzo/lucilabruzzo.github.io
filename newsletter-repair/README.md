@@ -20,3 +20,20 @@ Alojar el formulario en la aplicación HTML de Apps Script. `google.script.run` 
 **Limitación importante**: sin otra infraestructura, el formulario alojado por Apps Script se abrirá en una página externa para confirmar el registro. No se debe asumir que podrá incrustarse como iframe: las restricciones del navegador y del servidor pueden impedirlo. Un formulario totalmente integrado en el dominio requiere un proveedor de newsletter con formulario verificable o un backend propio.
 
 **Seguridad**: esta versión básica valida email y consentimiento, pero no incluye protección antispam avanzada, confirmación de propiedad del email (doble opt-in) ni baja autogestionada. Esas mejoras son recomendables antes de la publicación.
+
+
+## 11-12-2026: formulario nativo del Blog sin iframe
+
+La integración anterior mediante iframe de Apps Script no funcionó consistentemente. Fue reemplazada en `blog.html` por el formulario HTML nativo, con nombre, correo, consentimiento y botón en la misma página.
+
+**Para activarlo hay una modificación manual pendiente en el proyecto Apps Script ORIGINAL vinculado a `Newsletter - suscriptores`:**
+1. Abrir `Newsletter - suscriptores` → Extensions → Apps Script.
+2. En `Code.gs`, conservar una copia de seguridad y reemplazar el contenido COMPLETO por `newsletter-repair/Code.gs` de esta rama. El código mantiene `registrarSuscripcion`, `enviarBienvenida`, `hojaNewsletter_` y suma `doPost` y consulta de recibo en `doGet`.
+3. Guardar. Desde Apps Script, `Deploy → Manage deployments → Edit` sobre el despliegue original → `Version: New version → Deploy`. Mantener `Execute as: Me`, `Who has access: Anyone`.
+4. Con la URL /exec original abrir el formulario directo: sigue vigente. En la **vista previa local** del Blog probar con correo propio nuevo. Verificar la confirmación «¡Gracias! Tu suscripción quedó registrada» y una fila nueva en `Sheet1` con E=Sí, G=Activo. No ejecutar `enviarBienvenida` manualmente. El trigger existente sigue activo.
+5. Confirmar que al probar un correo repetido se indique que ya está registrado; verificar que no se duplique la fila.
+6. No fusionar a `main` ni desplegar la web pública sin aprobación.
+
+**Cómo funciona**: POST con `URLSearchParams` y respuesta opaca; confirmación obtenida por una segunda consulta JSONP que devuelve únicamente un identificador efímero y un estado, sin nombre ni correo. No se muestra éxito sobre un POST opaco. Si no llega confirmación, muestra incertidumbre y sugiere verificar antes de reintentar. Se utiliza CacheService durante 600 segundos; es efímero y puede perder entradas, por lo que una suscripción puede registrarse aunque no se logre confirmar en el navegador.
+
+**Seguridad**: el endpoint público recibe suscripciones; no debe aceptarse ninguna consulta que exponga datos de la hoja. El código restringe a 32 dígitos hexadecimales el recibo. Para publicar convendría añadir antispam / límites de tasa y un flujo de baja visible. La integración de frontend/servidor se ha validado estáticamente; aún requiere prueba de extremo a extremo.
