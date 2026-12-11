@@ -1642,3 +1642,56 @@ main.interior-redesign.page-migration > section.migr-impact-band > .container > 
  padding:1rem!important;grid-template-columns:42px minmax(0,1fr) 18px!important;
  }
 }
+
+/* Newsletter del blog: formulario propio, sin iframe, diseño editorial. */
+main.page-blog .lb-newsletter-layout{align-items:center!important;}
+main.page-blog form.lb-newsletter-native{
+ display:flex!important;flex-direction:column!important;align-items:stretch!important;
+ background:#fff!important;padding:clamp(1.5rem,3vw,2.25rem)!important;
+ border:1px solid #e5e0ea!important;border-radius:26px!important;
+ box-shadow:0 12px 30px rgba(37,63,71,.055);
+ width:100%!important;min-width:0!important;box-sizing:border-box!important;
+}
+main.page-blog .lb-newsletter-native>label:not(.lb-newsletter-consent){
+ font:700 .94rem/1.4 Arial,sans-serif!important;color:#253f47!important;
+ margin:0 0 .55rem!important;display:block!important;
+}
+main.page-blog .lb-newsletter-native input[type="text"],
+main.page-blog .lb-newsletter-native input[type="email"]{
+ width:100%!important;display:block!important;box-sizing:border-box!important;
+ min-height:49px!important;padding:.85rem 1rem!important;
+ border:1px solid #aebbbb!important;border-radius:12px!important;
+ background:#fff!important;color:#253f47!important;font:400 1rem Arial,sans-serif!important;
+ margin:0 0 1.1rem!important;
+}
+main.page-blog .lb-newsletter-native .lb-newsletter-consent{
+ display:flex!important;align-items:flex-start!important;gap:.8rem!important;
+ margin:.25rem 0 1.35rem!important;
+ font:400 .91rem/1.55 Arial,sans-serif!important;color:#314c52!important;
+}
+main.page-blog .lb-newsletter-native .lb-newsletter-consent input{
+ width:19px!important;height:19px!important;flex:0 0 19px!important;margin:.15rem 0 0!important;
+ accent-color:#314c52;
+}
+main.page-blog .lb-newsletter-native .lb-newsletter-controls{
+ display:flex!important;align-items:stretch!important;
+}
+main.page-blog .lb-newsletter-native .lb-newsletter-controls button{
+ display:inline-flex!important;justify-content:center!important;align-items:center!important;
+ min-height:49px!important;border:0!important;border-radius:999px!important;
+ background:#314c52!important;color:#fff!important;
+ padding:.85rem 1.5rem!important;font:700 .97rem Arial,sans-serif!important;
+ cursor:pointer;
+}
+main.page-blog .lb-newsletter-native .lb-newsletter-controls button:disabled{
+ opacity:.65;cursor:wait;
+}
+main.page-blog .lb-newsletter-native .lb-newsletter-status{
+ font:400 .91rem/1.5 Arial,sans-serif!important;margin:.8rem 0 0!important;min-height:1.3rem;
+ color:#253f47!important;
+}
+main.page-blog .lb-newsletter-native .lb-newsletter-status[data-state="error"]{color:#983b48!important;}
+main.page-blog .lb-newsletter-native .lb-newsletter-status[data-state="success"]{color:#225c4a!important;}
+main.page-blog .lb-newsletter-native .lb-newsletter-notice{
+ margin:.65rem 0 0!important;padding:0!important;font-size:.79rem!important;line-height:1.55!important;
+}
