@@ -16,10 +16,10 @@
     var href=link.getAttribute("href")||"";
     var low=href.toLowerCase(),page=location.pathname||"/";
     var base={page_section:page};
-    if(low.includes("calendar.app.google/")){
+    if(low.includes("calendar.app.google/vzuvih9qziclutuh9")){
       record("booking_click",Object.assign({booking_type:"free_consultation",booking_provider:"google_calendar"},base));
-    }else if(low.includes("calendly.com/")){
-      record("booking_click",Object.assign({booking_type:"first_interview",booking_provider:"calendly"},base));
+    }else if(low.includes("calendar.app.google/kkpyyd1t2495b9rpa")){
+      record("booking_click",Object.assign({booking_type:"first_interview",booking_provider:"google_calendar"},base));
     }else if(low.startsWith("https://wa.me/")||low.startsWith("https://api.whatsapp.com/")){
       record("contact_click",Object.assign({contact_channel:"whatsapp"},base));
     }else if(low.startsWith("mailto:")){
