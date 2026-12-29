@@ -2081,3 +2081,37 @@ main.interior-redesign.page-resources .resources-downloads-band .lb-downloads-di
   gap:.75rem;
  }
 }
+
+/* Blog / Novedades: apilar descripción y formulario en pantallas pequeñas. */
+@media(max-width:850px){
+  main.interior-redesign.page-blog .blog-newsletter-band .lb-newsletter-layout{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:1.5rem!important;
+    width:100%!important;
+    max-width:680px!important;
+    margin-inline:auto!important;
+  }
+  main.interior-redesign.page-blog .blog-newsletter-band .lb-newsletter-layout > div,
+  main.interior-redesign.page-blog .blog-newsletter-band .lb-newsletter-layout > form{
+    width:100%!important;
+    min-width:0!important;
+    max-width:none!important;
+    box-sizing:border-box!important;
+  }
+  main.interior-redesign.page-blog .blog-newsletter-band .lb-newsletter-layout > div{
+    text-align:left!important;
+  }
+  main.interior-redesign.page-blog .blog-newsletter-band .lb-newsletter-layout > form{
+    margin:0!important;
+  }
+}
+@media(max-width:520px){
+  main.interior-redesign.page-blog .blog-newsletter-band{
+    padding-inline:1rem!important;
+  }
+  main.interior-redesign.page-blog .blog-newsletter-band .lb-newsletter-layout > form{
+    padding:1.25rem!important;
+  }
+}
