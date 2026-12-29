@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lucilabruzzo.github.io/sitemap.xml
+Sitemap: https://www.lucilabruzzo.com/sitemap.xml
