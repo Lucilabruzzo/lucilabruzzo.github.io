@@ -72,6 +72,7 @@
        if(result==="success"){
          status.dataset.state="success";
          status.textContent="¡Gracias! Tu suscripción quedó registrada.";
+         document.dispatchEvent(new Event("lb:newsletter-subscribed"));
          form.reset();
        } else if(result==="exists"){
          status.dataset.state="info";
