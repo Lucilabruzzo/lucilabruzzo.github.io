@@ -1,33 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://lucilabruzzo.github.io/</loc>
-  </url>
-
-  <url>
-    <loc>https://lucilabruzzo.github.io/online-therapy.html</loc>
-  </url>
-
-  <url>
-    <loc>https://lucilabruzzo.github.io/migration-therapy.html</loc>
-  </url>
-
-  <url>
-    <loc>https://lucilabruzzo.github.io/resources.html</loc>
-  </url>
-
-  <url>
-    <loc>https://lucilabruzzo.github.io/contact.html</loc>
-  </url>
-
-  <url>
-    <loc>https://lucilabruzzo.github.io/blog.html</loc>
-  </url>
-
-  <url>
-    <loc>https://lucilabruzzo.github.io/blog/rituales-y-migracion.html</loc>
-  </url>
-
+  <url><loc>https://www.lucilabruzzo.com/</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/online-therapy.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/migration-therapy.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/honorarios.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/resources.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/blog.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/contact.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/condiciones.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/privacy.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/blog/rituales-y-migracion.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/blog/identidad-y-sentido.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/blog/parejas-interculturales-diferencia-y-vinculo.html</loc></url>
+  <url><loc>https://www.lucilabruzzo.com/blog/infancias-en-contexto-migratorio.html</loc></url>
 </urlset>
-
